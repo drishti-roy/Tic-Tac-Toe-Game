@@ -1,15 +1,16 @@
 # Tic Tac Toe Game
-A simple Tic Tac Toe game built with JavaScript.
+A simple Tic Tac Toe game built with JavaScript, HTML and CSS.
 
 ## About the Project
 This is a personal project that I built to practice JavaScript fundamentals,
 including DOM manipulation, event handling and basic game logic.
 
 ## Features
-- Two players take turns playing X and O.
-- Automatically detects the winner.
-- Detects a draw when the board is full.
-- Restart option to new game.
+- Two players take turns (O starts first, then X)
+- Automatically detects the winner using winning patterns
+- Detects a draw when all boxes are filled
+- Shows a result message at the end of the game
+- Reset Game and New Game buttons to play again
 
 ## Technologies Used
 - JavaScript
